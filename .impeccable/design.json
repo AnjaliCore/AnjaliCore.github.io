@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T21:50:00Z",
+  "title": "Design System: Anjali's Core",
+  "extensions": {
+    "colorMeta": {
+      "oxblood-burgundy": {
+        "role": "primary",
+        "displayName": "Oxblood Burgundy",
+        "canonical": "#561918",
+        "tonalRamp": ["#260808", "#3f1010", "#561918", "#6f2524", "#8b3b39", "#a95d5a", "#cb8e8b", "#edd3d1"]
+      },
+      "oxblood-deep": {
+        "role": "primary",
+        "displayName": "Oxblood Deep",
+        "canonical": "#3f1010",
+        "tonalRamp": ["#1c0505", "#2d0a0a", "#3f1010", "#571c1c", "#74302f", "#94504f", "#ba8381", "#e5cbca"]
+      },
+      "taupe-canvas": {
+        "role": "neutral",
+        "displayName": "Taupe Canvas",
+        "canonical": "#a89879",
+        "tonalRamp": ["#2c261c", "#473e2f", "#645844", "#85765c", "#a89879", "#bfb197", "#d7ccb8", "#eee9df"]
+      },
+      "taupe-card": {
+        "role": "neutral",
+        "displayName": "Taupe Card",
+        "canonical": "#88755c",
+        "tonalRamp": ["#2d251d", "#483c2f", "#685845", "#88755c", "#a59279", "#bfb09b", "#d8cebf", "#ede7df"]
+      },
+      "champagne-surface": {
+        "role": "neutral",
+        "displayName": "Champagne Surface",
+        "canonical": "#e8d8c6",
+        "tonalRamp": ["#2f261d", "#4c3e30", "#6c5947", "#8f7964", "#b39d87", "#d0beaa", "#e8d8c6", "#f6efe7"]
+      },
+      "ivory-surface": {
+        "role": "neutral",
+        "displayName": "Ivory Surface",
+        "canonical": "#f3eadc",
+        "tonalRamp": ["#2e2820", "#4b4134", "#6b5e4c", "#8e7f6a", "#b2a28d", "#d2c4b0", "#e7dccb", "#f3eadc"]
+      },
+      "cream-border": {
+        "role": "neutral",
+        "displayName": "Cream Border",
+        "canonical": "#d5c4ae",
+        "tonalRamp": ["#2c251d", "#483d30", "#685847", "#8b7863", "#af9c86", "#ccbba6", "#d5c4ae", "#efe7dc"]
+      },
+      "espresso-ink": {
+        "role": "neutral",
+        "displayName": "Espresso Ink",
+        "canonical": "#2d1810",
+        "tonalRamp": ["#190c07", "#2d1810", "#45291e", "#613e30", "#805848", "#a17969", "#c4a395", "#e6d6cf"]
+      },
+      "walnut-ink": {
+        "role": "neutral",
+        "displayName": "Walnut Ink",
+        "canonical": "#392816",
+        "tonalRamp": ["#1d1309", "#392816", "#543d25", "#725638", "#927352", "#b29474", "#d1b99f", "#ede2d5"]
+      },
+      "muted-umber": {
+        "role": "neutral",
+        "displayName": "Muted Umber",
+        "canonical": "#5a463a",
+        "tonalRamp": ["#211813", "#3a2c23", "#5a463a", "#755f52", "#937c6e", "#b29d90", "#d1c1b7", "#ece4df"]
+      },
+      "roast-stroke": {
+        "role": "neutral",
+        "displayName": "Roast Stroke",
+        "canonical": "#6e453b",
+        "tonalRamp": ["#241410", "#3e241e", "#58352d", "#6e453b", "#8d5f54", "#ad8176", "#cca9a0", "#ead9d5"]
+      },
+      "taupe-bar": {
+        "role": "neutral",
+        "displayName": "Taupe Bar",
+        "canonical": "#8d7b63",
+        "tonalRamp": ["#272119", "#42382b", "#605240", "#806e58", "#8d7b63", "#ad9d87", "#ccc0ae", "#ebe5dc"]
+      },
+      "stone-track": {
+        "role": "neutral",
+        "displayName": "Stone Track",
+        "canonical": "#dfd0be",
+        "tonalRamp": ["#2d261f", "#4a4035", "#6a5c4e", "#8d7d6c", "#b1a08e", "#cfc0ae", "#dfd0be", "#f3ece4"]
+      },
+      "input-cream": {
+        "role": "neutral",
+        "displayName": "Input Cream",
+        "canonical": "#fffaf2",
+        "tonalRamp": ["#2e2922", "#4b4338", "#6b6152", "#8e8270", "#b2a592", "#d2c7b6", "#ebe3d6", "#fffaf2"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero title ('Anjali's Core') and primary reach metric highlights."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major band section headings and pitch card title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card headings, KPI tile values, and reach leverage headlines."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Section lead descriptions, collaboration summaries, hook quotes, and email previews."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation links, pill buttons, filter tabs, chart axes, and tabular captions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "soft",
+        "value": "0 10px 28px rgba(45, 24, 16, 0.12)",
+        "purpose": "Brief builder frame, pitch storyboard drawer, and format card hover lift."
+      },
+      {
+        "name": "card-rest",
+        "value": "0 6px 20px rgba(45, 24, 16, 0.08)",
+        "purpose": "Subtle ambient grounding under resting champagne bento cards."
+      },
+      {
+        "name": "hero-overlay",
+        "value": "0 6px 18px rgba(45, 24, 16, 0.28)",
+        "purpose": "Separates floating hero PiP video frame and reach pill from collage media."
+      },
+      {
+        "name": "bubble-ring",
+        "value": "0 0 0 2px #c8b8a4, 0 3px 8px rgba(45, 24, 16, 0.16)",
+        "purpose": "Double-ring warm halo framing circular format highlight bubbles."
+      },
+      {
+        "name": "toast",
+        "value": "0 10px 24px rgba(24, 10, 6, 0.35)",
+        "purpose": "Fixed bottom-right status toast elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "interactive-ease",
+        "value": "0.2s ease",
+        "purpose": "Hover color inversions and micro-lifts on pill buttons, links, and highlight bubbles."
+      },
+      {
+        "name": "card-hover",
+        "value": "0.22s ease",
+        "purpose": "Smooth elevation transition on showcase format cards."
+      },
+      {
+        "name": "reveal-ease",
+        "value": "0.45s cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "IntersectionObserver section entrance reveal, disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1079px" },
+      { "name": "mobile", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Burgundy Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main conversion action for collab brief building and pre-filled mailto.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">Build a 20s Collab Brief</button>",
+      "css": ".ds-btn-primary { min-height: 44px; padding: 10px 16px; border-radius: 999px; border: 1.5px solid var(--accent-burgundy, #561918); background: var(--accent-burgundy, #561918); color: var(--surface-ivory, #f3eadc); font-family: var(--font-ui, 'DM Sans', sans-serif); font-size: 12.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease; } .ds-btn-primary:hover { background: var(--accent-burgundy-deep, #3f1010); border-color: var(--accent-burgundy-deep, #3f1010); transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent-burgundy, #561918); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Pill Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action button that inverts to oxblood-burgundy on hover.",
+      "html": "<button type=\"button\" class=\"ds-btn-outline\">Copy Slack Summary</button>",
+      "css": ".ds-btn-outline { min-height: 44px; padding: 10px 16px; border-radius: 999px; border: 1.5px solid #6e453b; background: transparent; color: var(--ink-espresso, #2d1810); font-family: var(--font-ui, 'DM Sans', sans-serif); font-size: 12.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease; } .ds-btn-outline:hover { background: var(--accent-burgundy, #561918); border-color: var(--accent-burgundy, #561918); color: var(--surface-ivory, #f3eadc); } .ds-btn-outline:focus-visible { outline: 2px solid var(--accent-burgundy, #561918); outline-offset: 3px; }"
+    },
+    {
+      "name": "Filter & Brief Chip",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Interactive format filter tab, period switch, and 3-tap brief selector pill.",
+      "html": "<div style=\"display:flex;gap:8px;\"><button type=\"button\" class=\"ds-chip is-active\">All Formats</button><button type=\"button\" class=\"ds-chip\">GRWM &amp; Skincare</button></div>",
+      "css": ".ds-chip { min-height: 38px; padding: 7px 14px; border-radius: 999px; border: 1.5px solid #5a3c2f; background: rgba(243, 234, 220, 0.55); color: var(--ink-espresso, #2d1810); font-family: var(--font-ui, 'DM Sans', sans-serif); font-size: 12.5px; font-weight: 600; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease; } .ds-chip:hover { background: var(--surface-champagne, #e8d8c6); } .ds-chip.is-active { background: var(--accent-burgundy, #561918); border-color: var(--accent-burgundy, #561918); color: var(--surface-ivory, #f3eadc); } .ds-chip:focus-visible { outline: 2px solid var(--accent-burgundy, #561918); outline-offset: 3px; }"
+    },
+    {
+      "name": "Champagne Bento Card",
+      "kind": "card",
+      "refersTo": "card-champagne",
+      "description": "Primary resting editorial module with cream hairline border and inset ivory box.",
+      "html": "<article class=\"ds-card-champagne\"><span class=\"ds-card-cat\">Hinglish Storytimes · 410K Peak</span><h3 class=\"ds-card-title\">Story-Infused Native Integration</h3><div class=\"ds-hook-box\"><strong>0–3s Hook:</strong>\"Wait until you hear what actually happened...\"</div></article>",
+      "css": ".ds-card-champagne { background: var(--surface-champagne, #e8d8c6); border: 1.5px solid var(--border-cream, #d5c4ae); border-radius: 22px; padding: 20px; color: var(--ink-espresso, #2d1810); box-shadow: 0 6px 20px rgba(45, 24, 16, 0.08); display: flex; flex-direction: column; gap: 8px; transition: transform 0.22s ease, box-shadow 0.22s ease; } .ds-card-champagne:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(45, 24, 16, 0.12); } .ds-card-cat { font-family: var(--font-ui, 'DM Sans', sans-serif); font-size: 12px; font-weight: 700; color: var(--accent-burgundy, #561918); } .ds-card-title { margin: 0; font-family: var(--font-display, 'Philosopher', Georgia, serif); font-size: 19px; font-weight: 700; line-height: 1.2; } .ds-hook-box { background: var(--surface-ivory, #f3eadc); border: 1px solid var(--border-cream, #d5c4ae); border-radius: 12px; padding: 8px 10px; font-family: var(--font-body, 'Imprima', sans-serif); font-size: 12.5px; line-height: 1.4; color: var(--ink-walnut, #392816); } .ds-hook-box strong { color: var(--accent-burgundy, #561918); margin-right: 4px; font-family: var(--font-ui, 'DM Sans', sans-serif); }"
+    },
+    {
+      "name": "Burgundy Framed Bento Card",
+      "kind": "card",
+      "refersTo": "card-burgundy-frame",
+      "description": "High-emphasis oxblood frame nesting a concentric champagne interior panel.",
+      "html": "<article class=\"ds-card-burgundy\"><div class=\"ds-card-burgundy-inner\"><h3 class=\"ds-b-title\">Who Actually Watches</h3><p class=\"ds-b-copy\">63.2% aged 18–34 · 72.5% Women · 80.9% India</p></div></article>",
+      "css": ".ds-card-burgundy { background: var(--accent-burgundy, #561918); border-radius: 24px; padding: 16px; box-shadow: 0 10px 28px rgba(45, 24, 16, 0.12); } .ds-card-burgundy-inner { background: var(--surface-champagne, #e8d8c6); border-radius: 18px; padding: 18px; color: var(--ink-espresso, #2d1810); } .ds-b-title { margin: 0 0 6px; font-family: var(--font-display, 'Philosopher', Georgia, serif); font-size: 21px; font-weight: 700; } .ds-b-copy { margin: 0; font-family: var(--font-body, 'Imprima', sans-serif); font-size: 13px; line-height: 1.4; color: var(--ink-walnut, #392816); }"
+    },
+    {
+      "name": "Brief Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Warm cream text input for brand name or campaign window inside the brief builder.",
+      "html": "<label class=\"ds-field\"><span>Brand Name / Hero SKU</span><input type=\"text\" placeholder=\"e.g. Plum / Glow Lip Oil\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 5px; font-family: var(--font-ui, 'DM Sans', sans-serif); font-size: 12px; font-weight: 600; color: var(--ink-muted, #5a463a); } .ds-field input { min-height: 42px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid var(--border-cream, #d5c4ae); background: #fffaf2; color: var(--ink-espresso, #2d1810); font-family: inherit; font-size: 13px; } .ds-field input:focus-visible { outline: 2px solid var(--accent-burgundy, #561918); outline-offset: 2px; }"
+    },
+    {
+      "name": "Top Burgundy Navigation Pill",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Full-pill floating burgundy header with circular home icon, links, and outlined email copy button.",
+      "html": "<header class=\"ds-nav\"><span class=\"ds-nav-home\" aria-hidden=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 10.5L12 3l9 7.5\"></path><path d=\"M5 9.5V20h14V9.5\"></path></svg></span><nav class=\"ds-nav-links\"><a href=\"#profile\">@anjalis_core</a><a href=\"#formats\">Formats</a><a href=\"#insights\">Insights</a></nav><button type=\"button\" class=\"ds-nav-email\">anjali.core@outlook.com</button></header>",
+      "css": ".ds-nav { background: var(--accent-burgundy, #561918); border-radius: 999px; padding: 10px 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-family: var(--font-ui, 'DM Sans', sans-serif); } .ds-nav-home { width: 36px; height: 36px; border-radius: 50%; background: var(--surface-champagne, #e8d8c6); color: var(--accent-burgundy, #561918); display: grid; place-items: center; flex-shrink: 0; } .ds-nav-links { display: flex; gap: 18px; font-size: 13px; font-weight: 500; } .ds-nav-links a { color: var(--surface-champagne, #e8d8c6); text-decoration: none; } .ds-nav-links a:hover { color: #ffffff; text-decoration: underline; text-underline-offset: 4px; } .ds-nav-email { height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(232, 216, 198, 0.72); background: transparent; color: var(--surface-ivory, #f3eadc); font-size: 12px; font-weight: 500; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease; } .ds-nav-email:hover { background: var(--surface-champagne, #e8d8c6); color: var(--accent-burgundy, #561918); } .ds-nav-email:focus-visible, .ds-nav-links a:focus-visible { outline: 2px solid var(--surface-ivory, #f3eadc); outline-offset: 3px; }"
+    },
+    {
+      "name": "KPI Proof Tile",
+      "kind": "custom",
+      "refersTo": "card-champagne",
+      "description": "Inset ivory metric tile using Philosopher tabular numerals above a DM Sans caption.",
+      "html": "<div class=\"ds-kpi-tile\"><span class=\"ds-kpi-val\">885.8K+</span><span class=\"ds-kpi-lbl\">Unique Viewers</span></div>",
+      "css": ".ds-kpi-tile { background: var(--surface-ivory, #f3eadc); border: 1px solid var(--border-cream, #d5c4ae); border-radius: 12px; padding: 10px 12px; text-align: center; } .ds-kpi-val { display: block; font-family: var(--font-display, 'Philosopher', Georgia, serif); font-variant-numeric: tabular-nums; font-size: 19px; font-weight: 700; color: var(--ink-espresso, #2d1810); } .ds-kpi-lbl { display: block; margin-top: 2px; font-family: var(--font-ui, 'DM Sans', sans-serif); font-size: 12px; color: var(--ink-muted, #5a463a); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Champagne & Oxblood Bento Salon",
+    "overview": "The shipped system presents a warm editorial bento scrapbook built on a sunlit taupe canvas. Generous champagne and ivory cards sit cleanly inside a single `67%` desktop editorial column (`max-width: 1440px`), anchored by deep oxblood-burgundy structural shells, pill navigation, and circular format highlight bubbles.\n\nRather than relying on bright SaaS gradients, glassmorphism, or heavy drop shadows, hierarchy comes from tonal contrast between warm parchment surfaces (champagne and ivory) and deep burgundy framing. Paired display serifs and crisp tabular sans-serif metrics let brand marketers scan reach proof and creative samples without visual noise.",
+    "keyCharacteristics": [
+      "Warm taupe outer canvas holding nested champagne and ivory bento containers",
+      "Single oxblood-burgundy accent reserved for primary CTAs, active tabs, chart highlights, and structural card frames",
+      "Editorial `Philosopher` headings paired with `Imprima` body prose and `DM Sans` tabular UI controls",
+      "Generous pill (`999px`) interactive controls contrasted against nested `12px–26px` rounded containers",
+      "Calm, flat-first elevation using crisp `1px–1.5px` cream hairlines and subtle espresso-tinted ambient shadows"
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Family Rule",
+        "body": "Oxblood burgundy (`#561918`) and its hover shade (`#3f1010`) carry every interactive emphasis, active state, and featured frame; never introduce secondary neon, pastel, or cool-slate accents.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cream-on-Burgundy Inversion Rule",
+        "body": "Whenever an interactive or high-density card uses an oxblood-burgundy outer shell (the Instagram reach card, demographics card, and brief builder frame), it nests a champagne or ivory inner panel (`18px–20px` radius) to hold charts, forms, and dark espresso typography.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Proof Rule",
+        "body": "Every reach figure, percentage, and view count enables tabular numerals (`tabular-nums`) so switching between 30-day and 90-day windows or scanning bar rows never causes horizontal jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Title-Case Display Rule",
+        "body": "Headings stay in natural title or sentence case without forced uppercase transforms or wide-tracked eyebrow kickers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Aligned 67% Spine Rule",
+        "body": "Every major band below the fold matches the exact `67%` width (`max-width: 964.8px`) of the desktop navigation pill and hero shell so outer margins stay unbroken from top nav to footer.",
+        "section": "layout"
+      },
+      {
+        "name": "The Tonal Nesting Rule",
+        "body": "Convey container depth first by stepping from taupe (`#a89879`) to champagne (`#e8d8c6`) to ivory (`#f3eadc`) with `1px–1.5px` borders; keep ambient shadows low-opacity (`<= 0.12`) on resting content cards.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Concentric Nesting Rule",
+        "body": "Outer `16px`-padded frames (`24px–26px` radius) house inner panels (`18px–20px` radius) so border curvature tightens naturally as containers nest inward.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do anchor every page section to the `67%` desktop editorial band (`max-width: 1440px` outer cap) and preserve `52px` vertical rhythm between bands.",
+      "Do use tonal layering (`#a89879` to `#e8d8c6` to `#f3eadc`) paired with `1px–1.5px` `#d5c4ae` borders as the primary way to separate nested information.",
+      "Do enable tabular numerals (`tabular-nums`) on all view counts, percentages, and insight tables, and reserve `#561918` exclusively for active states, primary CTAs, chart highlights, and featured structural frames.",
+      "Do keep interactive controls, navigation bars, and status tags in full pill (`999px`) shapes while stepping container corners concentrically from `26px`/`24px` outer frames down to `18px`/`12px` inner tiles.",
+      "Do provide keyboard-visible focus rings (`#561918` on light surfaces, `#f3eadc` on burgundy surfaces) and honor `prefers-reduced-motion: reduce`."
+    ],
+    "donts": [
+      "Don't introduce cool greys, pure `#ffffff` card backgrounds, neon accents, or secondary brand colors outside the taupe-champagne-ivory-oxblood palette.",
+      "Don't stack heavy drop shadows on inner tiles or use sharp `0px` corners inside the rounded bento system.",
+      "Don't place dark espresso text directly on `#561918` burgundy or `#88755c` taupe without nesting a `#e8d8c6` champagne or `#f3eadc` ivory surface inside.",
+      "Don't replace inline SVGs with icon font packages or add uppercase wide-tracked eyebrow kickers above headings."
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "stage": "hero",
+  "id": "hero",
+  "title": "First viewport",
+  "comp": {
+    "path": ".impeccable/mocks/comp-v2-1-burgundy-champagne.png",
+    "width": 1344,
+    "height": 756
+  },
+  "components": [
+    {
+      "id": "first-viewport",
+      "name": "First viewport",
+      "medium": "HTML / CSS",
+      "note": "Assembled first viewport",
+      "box": { "x": 0, "y": 0, "w": 1, "h": 1 },
+      "preview": { "kind": "page", "path": "index.html" },
+      "dependencies": [
+        "styles.css",
+        "assets/fonts/philosopher-400.woff2",
+        "assets/fonts/philosopher-700.woff2",
+        "assets/fonts/imprima-400.woff2",
+        "assets/fonts/dm-sans-400.woff2",
+        "assets/fonts/dm-sans-500.woff2",
+        "assets/fonts/dm-sans-700.woff2",
+        "assets/plates/hero-collage-media.png",
+        "assets/plates/hero-mini-video-pip.png",
+        "assets/plates/bubble-grwm.png",
+        "assets/plates/bubble-storytime.png",
+        "assets/plates/bubble-lifestyle.png",
+        "assets/plates/pitch-card-video.png"
+      ]
+    }
+  ]
+}

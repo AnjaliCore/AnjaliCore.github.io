@@ -1,0 +1,1768 @@
+{
+  "tool": "comp-spec inspect-map",
+  "version": 1,
+  "referenceOnly": true,
+  "stateChanged": false,
+  "comp": ".impeccable/mocks/comp-v2-1-burgundy-champagne.png",
+  "compSize": {
+    "width": 1344,
+    "height": 756
+  },
+  "inputRegionCount": 26,
+  "regions": [
+    {
+      "id": "top-nav-bar",
+      "kind": "chrome",
+      "note": "Deep burgundy rounded pill top navigation bar",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.165,
+        "y": 0.052,
+        "w": 0.67,
+        "h": 0.095
+      },
+      "px": {
+        "x": 222,
+        "y": 39,
+        "w": 900,
+        "h": 72
+      },
+      "aspect": 12.5,
+      "palette": [
+        {
+          "hex": "#561818",
+          "coverage": 0.8825
+        },
+        {
+          "hex": "#a89878",
+          "coverage": 0.0597
+        },
+        {
+          "hex": "#eed4c5",
+          "coverage": 0.0255
+        },
+        {
+          "hex": "#c69995",
+          "coverage": 0.0234
+        },
+        {
+          "hex": "#683e35",
+          "coverage": 0.0089
+        }
+      ],
+      "detail": {
+        "energy": 29.7801
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 1,
+      "cropPath": "region-1.png"
+    },
+    {
+      "id": "nav-home-btn",
+      "kind": "control",
+      "note": "Circular cream home button inside top burgundy nav bar",
+      "grid": null,
+      "parentId": "top-nav-bar",
+      "box": {
+        "x": 0.174,
+        "y": 0.07,
+        "w": 0.034,
+        "h": 0.06
+      },
+      "px": {
+        "x": 234,
+        "y": 53,
+        "w": 46,
+        "h": 45
+      },
+      "aspect": 1.0222,
+      "palette": [
+        {
+          "hex": "#551717",
+          "coverage": 0.5167
+        },
+        {
+          "hex": "#ebdac7",
+          "coverage": 0.3833
+        },
+        {
+          "hex": "#906b5e",
+          "coverage": 0.0417
+        },
+        {
+          "hex": "#63382d",
+          "coverage": 0.0292
+        },
+        {
+          "hex": "#c8a89a",
+          "coverage": 0.0292
+        }
+      ],
+      "detail": {
+        "energy": 11.0887
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 2,
+      "cropPath": "region-2.png"
+    },
+    {
+      "id": "nav-links",
+      "kind": "text",
+      "note": "Cream navigation links @anjalis_core Formats Insights @LEESWAY0",
+      "grid": null,
+      "parentId": "top-nav-bar",
+      "box": {
+        "x": 0.208,
+        "y": 0.082,
+        "w": 0.285,
+        "h": 0.035
+      },
+      "px": {
+        "x": 280,
+        "y": 62,
+        "w": 383,
+        "h": 26
+      },
+      "aspect": 14.7308,
+      "palette": [
+        {
+          "hex": "#561818",
+          "coverage": 0.8314
+        },
+        {
+          "hex": "#f0cec4",
+          "coverage": 0.0559
+        },
+        {
+          "hex": "#996864",
+          "coverage": 0.0498
+        },
+        {
+          "hex": "#6c4139",
+          "coverage": 0.0358
+        },
+        {
+          "hex": "#c1978d",
+          "coverage": 0.0271
+        }
+      ],
+      "detail": {
+        "energy": 43.7245
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 3,
+      "cropPath": "region-3.png"
+    },
+    {
+      "id": "nav-email-pill",
+      "kind": "control",
+      "note": "Outlined burgundy email pill button anjali.core@outlook.com",
+      "grid": null,
+      "parentId": "top-nav-bar",
+      "box": {
+        "x": 0.648,
+        "y": 0.068,
+        "w": 0.144,
+        "h": 0.062
+      },
+      "px": {
+        "x": 871,
+        "y": 51,
+        "w": 194,
+        "h": 47
+      },
+      "aspect": 4.1277,
+      "palette": [
+        {
+          "hex": "#561817",
+          "coverage": 0.8355
+        },
+        {
+          "hex": "#c69796",
+          "coverage": 0.1133
+        },
+        {
+          "hex": "#966a67",
+          "coverage": 0.0187
+        },
+        {
+          "hex": "#ddb7ad",
+          "coverage": 0.0167
+        },
+        {
+          "hex": "#71443f",
+          "coverage": 0.0158
+        }
+      ],
+      "detail": {
+        "energy": 36.9139
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 4,
+      "cropPath": "region-4.png"
+    },
+    {
+      "id": "nav-search-btn",
+      "kind": "control",
+      "note": "Minimalist cream search icon button on right of top nav",
+      "grid": null,
+      "parentId": "top-nav-bar",
+      "box": {
+        "x": 0.796,
+        "y": 0.074,
+        "w": 0.028,
+        "h": 0.05
+      },
+      "px": {
+        "x": 1070,
+        "y": 56,
+        "w": 38,
+        "h": 38
+      },
+      "aspect": 1,
+      "palette": [
+        {
+          "hex": "#571717",
+          "coverage": 0.9172
+        },
+        {
+          "hex": "#efdaca",
+          "coverage": 0.0414
+        },
+        {
+          "hex": "#683c34",
+          "coverage": 0.0237
+        },
+        {
+          "hex": "#a38373",
+          "coverage": 0.0178
+        }
+      ],
+      "detail": {
+        "energy": 5.3931
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 5,
+      "cropPath": "region-5.png"
+    },
+    {
+      "id": "hero-card-shell",
+      "kind": "chrome",
+      "note": "Large rounded champagne-cream hero bento card",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.164,
+        "y": 0.166,
+        "w": 0.672,
+        "h": 0.634
+      },
+      "px": {
+        "x": 220,
+        "y": 125,
+        "w": 903,
+        "h": 479
+      },
+      "aspect": 1.8852,
+      "palette": [
+        {
+          "hex": "#e6d7c5",
+          "coverage": 0.4842
+        },
+        {
+          "hex": "#a89a86",
+          "coverage": 0.2336
+        },
+        {
+          "hex": "#7f634c",
+          "coverage": 0.1459
+        },
+        {
+          "hex": "#1b150f",
+          "coverage": 0.0702
+        },
+        {
+          "hex": "#4a3422",
+          "coverage": 0.0661
+        }
+      ],
+      "detail": {
+        "energy": 38.838
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "flags": [
+        {
+          "id": "painted-pixels",
+          "message": "Looks painted: 83 colours beyond its two main tones and soft shading across 48% of it. Drawn in code, this becomes a flat copy."
+        }
+      ],
+      "number": 6,
+      "cropPath": "region-6.png"
+    },
+    {
+      "id": "hero-collage-media",
+      "kind": "image",
+      "note": "Three-panel editorial photography strip showing young Indian creator applying blush/makeup, smiling at cafe table, and filming mirror selfie",
+      "grid": null,
+      "bleed": true,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.185,
+        "y": 0.202,
+        "w": 0.63,
+        "h": 0.405
+      },
+      "px": {
+        "x": 249,
+        "y": 153,
+        "w": 847,
+        "h": 306
+      },
+      "aspect": 2.768,
+      "palette": [
+        {
+          "hex": "#aea08f",
+          "coverage": 0.3432
+        },
+        {
+          "hex": "#836c55",
+          "coverage": 0.2641
+        },
+        {
+          "hex": "#e0d8cc",
+          "coverage": 0.1791
+        },
+        {
+          "hex": "#16120f",
+          "coverage": 0.1084
+        },
+        {
+          "hex": "#61422b",
+          "coverage": 0.1052
+        }
+      ],
+      "detail": {
+        "energy": 46.8555
+      },
+      "medium": "raster",
+      "plate": "assets/plates/hero-collage-media.png",
+      "text": null,
+      "number": 7,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 11685,
+        "totalPixels": 259182,
+        "remainingPixels": 247497,
+        "excludedFraction": 0.04508414936222423,
+        "fullyExcluded": false,
+        "regions": [
+          {
+            "id": "hero-reach-pill",
+            "kind": "control",
+            "cropPx": {
+              "x": 547,
+              "y": 252,
+              "w": 285,
+              "h": 41
+            },
+            "pixels": 11685
+          }
+        ],
+        "ignoredContainers": [
+          "hero-card-shell"
+        ]
+      },
+      "cropPath": "region-7.png",
+      "referencePath": "reference-7.png"
+    },
+    {
+      "id": "hero-mini-video-pip",
+      "kind": "image",
+      "note": "Floating rounded mini video thumbnail preview with play triangle overlay",
+      "grid": null,
+      "bleed": true,
+      "parentId": "hero-collage-media",
+      "box": {
+        "x": 0.198,
+        "y": 0.484,
+        "w": 0.095,
+        "h": 0.104
+      },
+      "px": {
+        "x": 266,
+        "y": 366,
+        "w": 128,
+        "h": 79
+      },
+      "aspect": 1.6203,
+      "palette": [
+        {
+          "hex": "#71604d",
+          "coverage": 0.608
+        },
+        {
+          "hex": "#402d1e",
+          "coverage": 0.1345
+        },
+        {
+          "hex": "#9a7d5e",
+          "coverage": 0.0909
+        },
+        {
+          "hex": "#e4d4bc",
+          "coverage": 0.089
+        },
+        {
+          "hex": "#16120f",
+          "coverage": 0.0777
+        }
+      ],
+      "detail": {
+        "energy": 19.754
+      },
+      "medium": "raster",
+      "plate": "assets/plates/hero-mini-video-pip.png",
+      "text": null,
+      "number": 8,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 10112,
+        "remainingPixels": 10112,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": [
+          "hero-card-shell"
+        ]
+      },
+      "cropPath": "region-8.png",
+      "referencePath": "reference-8.png"
+    },
+    {
+      "id": "hero-reach-pill",
+      "kind": "control",
+      "note": "Deep burgundy rounded pill overlay showing Anjali (@anjalis_core) · 2.65M views (30d)",
+      "grid": null,
+      "parentId": "hero-collage-media",
+      "box": {
+        "x": 0.592,
+        "y": 0.536,
+        "w": 0.212,
+        "h": 0.054
+      },
+      "px": {
+        "x": 796,
+        "y": 405,
+        "w": 285,
+        "h": 41
+      },
+      "aspect": 6.9512,
+      "palette": [
+        {
+          "hex": "#501818",
+          "coverage": 0.7674
+        },
+        {
+          "hex": "#8b6c60",
+          "coverage": 0.0797
+        },
+        {
+          "hex": "#a59382",
+          "coverage": 0.0556
+        },
+        {
+          "hex": "#734442",
+          "coverage": 0.0491
+        },
+        {
+          "hex": "#211c12",
+          "coverage": 0.0482
+        }
+      ],
+      "detail": {
+        "energy": 44.5145
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 9,
+      "cropPath": "region-9.png"
+    },
+    {
+      "id": "bubble-grwm",
+      "kind": "image",
+      "note": "Circular creator highlight photo thumbnail for GRWM",
+      "grid": null,
+      "bleed": true,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.187,
+        "y": 0.629,
+        "w": 0.05,
+        "h": 0.092
+      },
+      "px": {
+        "x": 251,
+        "y": 476,
+        "w": 67,
+        "h": 70
+      },
+      "aspect": 0.9571,
+      "palette": [
+        {
+          "hex": "#e7d8c4",
+          "coverage": 0.4757
+        },
+        {
+          "hex": "#b6a38b",
+          "coverage": 0.2105
+        },
+        {
+          "hex": "#97836d",
+          "coverage": 0.1478
+        },
+        {
+          "hex": "#7c5c47",
+          "coverage": 0.1012
+        },
+        {
+          "hex": "#433125",
+          "coverage": 0.0648
+        }
+      ],
+      "detail": {
+        "energy": 13.7393
+      },
+      "medium": "raster",
+      "plate": "assets/plates/bubble-grwm.png",
+      "text": null,
+      "number": 10,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 4690,
+        "remainingPixels": 4690,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": [
+          "hero-card-shell"
+        ]
+      },
+      "cropPath": "region-10.png",
+      "referencePath": "reference-10.png"
+    },
+    {
+      "id": "bubble-storytime",
+      "kind": "image",
+      "note": "Circular creator highlight photo thumbnail for Storytime",
+      "grid": null,
+      "bleed": true,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.249,
+        "y": 0.629,
+        "w": 0.05,
+        "h": 0.092
+      },
+      "px": {
+        "x": 335,
+        "y": 476,
+        "w": 67,
+        "h": 70
+      },
+      "aspect": 0.9571,
+      "palette": [
+        {
+          "hex": "#e5d7c3",
+          "coverage": 0.4971
+        },
+        {
+          "hex": "#aa977f",
+          "coverage": 0.1903
+        },
+        {
+          "hex": "#7e634c",
+          "coverage": 0.1728
+        },
+        {
+          "hex": "#473523",
+          "coverage": 0.0913
+        },
+        {
+          "hex": "#1a110b",
+          "coverage": 0.0485
+        }
+      ],
+      "detail": {
+        "energy": 14.5705
+      },
+      "medium": "raster",
+      "plate": "assets/plates/bubble-storytime.png",
+      "text": null,
+      "number": 11,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 4690,
+        "remainingPixels": 4690,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": [
+          "hero-card-shell"
+        ]
+      },
+      "cropPath": "region-11.png",
+      "referencePath": "reference-11.png"
+    },
+    {
+      "id": "bubble-lifestyle",
+      "kind": "image",
+      "note": "Circular creator highlight photo thumbnail for Lifestyle",
+      "grid": null,
+      "bleed": true,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.311,
+        "y": 0.629,
+        "w": 0.05,
+        "h": 0.092
+      },
+      "px": {
+        "x": 418,
+        "y": 476,
+        "w": 67,
+        "h": 70
+      },
+      "aspect": 0.9571,
+      "palette": [
+        {
+          "hex": "#e7d7c3",
+          "coverage": 0.5136
+        },
+        {
+          "hex": "#b1a28b",
+          "coverage": 0.2198
+        },
+        {
+          "hex": "#6e583f",
+          "coverage": 0.1148
+        },
+        {
+          "hex": "#927761",
+          "coverage": 0.1128
+        },
+        {
+          "hex": "#3d2a1a",
+          "coverage": 0.0389
+        }
+      ],
+      "detail": {
+        "energy": 12.1593
+      },
+      "medium": "raster",
+      "plate": "assets/plates/bubble-lifestyle.png",
+      "text": null,
+      "number": 12,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 4690,
+        "remainingPixels": 4690,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": [
+          "hero-card-shell"
+        ]
+      },
+      "cropPath": "region-12.png",
+      "referencePath": "reference-12.png"
+    },
+    {
+      "id": "label-grwm",
+      "kind": "text",
+      "note": "Small caption GRWM under first circular highlight",
+      "grid": null,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.192,
+        "y": 0.728,
+        "w": 0.042,
+        "h": 0.025
+      },
+      "px": {
+        "x": 258,
+        "y": 550,
+        "w": 56,
+        "h": 19
+      },
+      "aspect": 2.9474,
+      "palette": [
+        {
+          "hex": "#e8d9c4",
+          "coverage": 0.8045
+        },
+        {
+          "hex": "#b8a88e",
+          "coverage": 0.0752
+        },
+        {
+          "hex": "#3c2c1a",
+          "coverage": 0.0677
+        },
+        {
+          "hex": "#806c58",
+          "coverage": 0.0301
+        },
+        {
+          "hex": "#230808",
+          "coverage": 0.0226
+        }
+      ],
+      "detail": {
+        "energy": 16.9865
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 13,
+      "cropPath": "region-13.png"
+    },
+    {
+      "id": "label-storytime",
+      "kind": "text",
+      "note": "Small caption Storytime under second circular highlight",
+      "grid": null,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.248,
+        "y": 0.728,
+        "w": 0.054,
+        "h": 0.025
+      },
+      "px": {
+        "x": 333,
+        "y": 550,
+        "w": 73,
+        "h": 19
+      },
+      "aspect": 3.8421,
+      "palette": [
+        {
+          "hex": "#e6d6c3",
+          "coverage": 0.8057
+        },
+        {
+          "hex": "#ac9c85",
+          "coverage": 0.12
+        },
+        {
+          "hex": "#483824",
+          "coverage": 0.0457
+        },
+        {
+          "hex": "#745c50",
+          "coverage": 0.0229
+        },
+        {
+          "hex": "#a88888",
+          "coverage": 0.0057
+        }
+      ],
+      "detail": {
+        "energy": 19.5934
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 14,
+      "cropPath": "region-14.png"
+    },
+    {
+      "id": "label-lifestyle",
+      "kind": "text",
+      "note": "Small caption Lifestyle under third circular highlight",
+      "grid": null,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.313,
+        "y": 0.728,
+        "w": 0.048,
+        "h": 0.025
+      },
+      "px": {
+        "x": 421,
+        "y": 550,
+        "w": 65,
+        "h": 19
+      },
+      "aspect": 3.4211,
+      "palette": [
+        {
+          "hex": "#e8d8c4",
+          "coverage": 0.817
+        },
+        {
+          "hex": "#ad9c86",
+          "coverage": 0.1307
+        },
+        {
+          "hex": "#4b3525",
+          "coverage": 0.0327
+        },
+        {
+          "hex": "#806858",
+          "coverage": 0.0131
+        },
+        {
+          "hex": "#281808",
+          "coverage": 0.0065
+        }
+      ],
+      "detail": {
+        "energy": 16.5732
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 15,
+      "cropPath": "region-15.png"
+    },
+    {
+      "id": "hero-title",
+      "kind": "text",
+      "note": "Editorial dark espresso serif headline Anjali's Core",
+      "grid": null,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.435,
+        "y": 0.636,
+        "w": 0.185,
+        "h": 0.058
+      },
+      "px": {
+        "x": 585,
+        "y": 481,
+        "w": 249,
+        "h": 44
+      },
+      "aspect": 5.6591,
+      "palette": [
+        {
+          "hex": "#e8d8c4",
+          "coverage": 0.8088
+        },
+        {
+          "hex": "#371e0f",
+          "coverage": 0.1253
+        },
+        {
+          "hex": "#ad9987",
+          "coverage": 0.0386
+        },
+        {
+          "hex": "#6c5341",
+          "coverage": 0.0249
+        },
+        {
+          "hex": "#483818",
+          "coverage": 0.0024
+        }
+      ],
+      "detail": {
+        "energy": 40.9993
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 16,
+      "cropPath": "region-16.png"
+    },
+    {
+      "id": "hero-bio",
+      "kind": "text",
+      "note": "Two-line creator pitch paragraph describing Hinglish storytelling, GRWM, skincare, and 885K+ unique viewers/mo",
+      "grid": null,
+      "parentId": "hero-card-shell",
+      "box": {
+        "x": 0.435,
+        "y": 0.698,
+        "w": 0.378,
+        "h": 0.068
+      },
+      "px": {
+        "x": 585,
+        "y": 528,
+        "w": 508,
+        "h": 51
+      },
+      "aspect": 9.9608,
+      "palette": [
+        {
+          "hex": "#e8d8c5",
+          "coverage": 0.8374
+        },
+        {
+          "hex": "#392816",
+          "coverage": 0.0629
+        },
+        {
+          "hex": "#9f8e7b",
+          "coverage": 0.0542
+        },
+        {
+          "hex": "#685744",
+          "coverage": 0.0434
+        },
+        {
+          "hex": "#200808",
+          "coverage": 0.0021
+        }
+      ],
+      "detail": {
+        "energy": 46.4071
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 17,
+      "cropPath": "region-17.png"
+    },
+    {
+      "id": "pitch-card-shell",
+      "kind": "chrome",
+      "note": "Lower-left rounded taupe-bordered card container for 30s Creator Pitch Video",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.165,
+        "y": 0.822,
+        "w": 0.326,
+        "h": 0.178
+      },
+      "px": {
+        "x": 222,
+        "y": 621,
+        "w": 438,
+        "h": 135
+      },
+      "aspect": 3.2444,
+      "palette": [
+        {
+          "hex": "#a79677",
+          "coverage": 0.7026
+        },
+        {
+          "hex": "#86745f",
+          "coverage": 0.1955
+        },
+        {
+          "hex": "#deceb7",
+          "coverage": 0.0755
+        },
+        {
+          "hex": "#1a1812",
+          "coverage": 0.0188
+        },
+        {
+          "hex": "#423d37",
+          "coverage": 0.0076
+        }
+      ],
+      "detail": {
+        "energy": 13.3189
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 18,
+      "cropPath": "region-18.png"
+    },
+    {
+      "id": "pitch-card-title",
+      "kind": "text",
+      "note": "Cream serif heading 30s Creator Pitch Video",
+      "grid": null,
+      "parentId": "pitch-card-shell",
+      "box": {
+        "x": 0.18,
+        "y": 0.858,
+        "w": 0.215,
+        "h": 0.044
+      },
+      "px": {
+        "x": 242,
+        "y": 649,
+        "w": 289,
+        "h": 33
+      },
+      "aspect": 8.7576,
+      "palette": [
+        {
+          "hex": "#a8987a",
+          "coverage": 0.7966
+        },
+        {
+          "hex": "#deceb4",
+          "coverage": 0.2034
+        }
+      ],
+      "detail": {
+        "energy": 26.7994
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 19,
+      "cropPath": "region-19.png"
+    },
+    {
+      "id": "pitch-card-video",
+      "kind": "image",
+      "note": "Portrait creator video thumbnail peeking inside rounded border",
+      "grid": null,
+      "bleed": true,
+      "parentId": "pitch-card-shell",
+      "box": {
+        "x": 0.186,
+        "y": 0.922,
+        "w": 0.286,
+        "h": 0.078
+      },
+      "px": {
+        "x": 250,
+        "y": 697,
+        "w": 384,
+        "h": 59
+      },
+      "aspect": 6.5085,
+      "palette": [
+        {
+          "hex": "#8e7c63",
+          "coverage": 0.8045
+        },
+        {
+          "hex": "#b9a38a",
+          "coverage": 0.0955
+        },
+        {
+          "hex": "#191812",
+          "coverage": 0.0516
+        },
+        {
+          "hex": "#b89069",
+          "coverage": 0.0258
+        },
+        {
+          "hex": "#79583d",
+          "coverage": 0.0226
+        }
+      ],
+      "detail": {
+        "energy": 15.2228
+      },
+      "medium": "raster",
+      "plate": "assets/plates/pitch-card-video.png",
+      "text": null,
+      "number": 20,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 0,
+        "totalPixels": 22656,
+        "remainingPixels": 22656,
+        "excludedFraction": 0.0,
+        "fullyExcluded": false,
+        "regions": [],
+        "ignoredContainers": [
+          "pitch-card-shell"
+        ]
+      },
+      "cropPath": "region-20.png",
+      "referencePath": "reference-20.png"
+    },
+    {
+      "id": "ig-card-shell",
+      "kind": "chrome",
+      "note": "Lower-right deep burgundy rounded outer frame for Instagram Reach card",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.508,
+        "y": 0.822,
+        "w": 0.327,
+        "h": 0.178
+      },
+      "px": {
+        "x": 683,
+        "y": 621,
+        "w": 439,
+        "h": 135
+      },
+      "aspect": 3.2519,
+      "palette": [
+        {
+          "hex": "#e8d8c4",
+          "coverage": 0.5958
+        },
+        {
+          "hex": "#571818",
+          "coverage": 0.2967
+        },
+        {
+          "hex": "#7b5e4f",
+          "coverage": 0.0477
+        },
+        {
+          "hex": "#ac987f",
+          "coverage": 0.0453
+        },
+        {
+          "hex": "#3f2918",
+          "coverage": 0.0145
+        }
+      ],
+      "detail": {
+        "energy": 29.0115
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 21,
+      "cropPath": "region-21.png"
+    },
+    {
+      "id": "ig-inner-card",
+      "kind": "chrome",
+      "note": "Champagne-cream inner social profile card inside burgundy container",
+      "grid": null,
+      "container": true,
+      "parentId": "ig-card-shell",
+      "box": {
+        "x": 0.528,
+        "y": 0.854,
+        "w": 0.287,
+        "h": 0.146
+      },
+      "px": {
+        "x": 710,
+        "y": 646,
+        "w": 386,
+        "h": 110
+      },
+      "aspect": 3.5091,
+      "palette": [
+        {
+          "hex": "#ead9c6",
+          "coverage": 0.8772
+        },
+        {
+          "hex": "#581818",
+          "coverage": 0.0667
+        },
+        {
+          "hex": "#bfa999",
+          "coverage": 0.0198
+        },
+        {
+          "hex": "#95786a",
+          "coverage": 0.0183
+        },
+        {
+          "hex": "#5d4736",
+          "coverage": 0.0181
+        }
+      ],
+      "detail": {
+        "energy": 33.639
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 22,
+      "cropPath": "region-22.png"
+    },
+    {
+      "id": "ig-handle-text",
+      "kind": "text",
+      "note": "Instagram handle @anjalis_core with small icon",
+      "grid": null,
+      "parentId": "ig-inner-card",
+      "box": {
+        "x": 0.538,
+        "y": 0.88,
+        "w": 0.115,
+        "h": 0.034
+      },
+      "px": {
+        "x": 723,
+        "y": 665,
+        "w": 155,
+        "h": 26
+      },
+      "aspect": 5.9615,
+      "palette": [
+        {
+          "hex": "#e8d8c4",
+          "coverage": 0.787
+        },
+        {
+          "hex": "#2b160b",
+          "coverage": 0.0935
+        },
+        {
+          "hex": "#93816e",
+          "coverage": 0.0522
+        },
+        {
+          "hex": "#503a2a",
+          "coverage": 0.0435
+        },
+        {
+          "hex": "#744f48",
+          "coverage": 0.0239
+        }
+      ],
+      "detail": {
+        "energy": 41.8802
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 23,
+      "cropPath": "region-23.png"
+    },
+    {
+      "id": "ig-stats-line",
+      "kind": "text",
+      "note": "Stats summary 2.65M views · 97.3% cold reach · 72.5% women",
+      "grid": null,
+      "parentId": "ig-inner-card",
+      "box": {
+        "x": 0.538,
+        "y": 0.916,
+        "w": 0.248,
+        "h": 0.028
+      },
+      "px": {
+        "x": 723,
+        "y": 692,
+        "w": 333,
+        "h": 21
+      },
+      "aspect": 15.8571,
+      "palette": [
+        {
+          "hex": "#e8d8c3",
+          "coverage": 0.8684
+        },
+        {
+          "hex": "#afa08c",
+          "coverage": 0.0439
+        },
+        {
+          "hex": "#73604f",
+          "coverage": 0.0426
+        },
+        {
+          "hex": "#3c2a17",
+          "coverage": 0.0374
+        },
+        {
+          "hex": "#5b4b2b",
+          "coverage": 0.0077
+        }
+      ],
+      "detail": {
+        "energy": 59.1717
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 24,
+      "cropPath": "region-24.png"
+    },
+    {
+      "id": "ig-btn-copy",
+      "kind": "control",
+      "note": "Outlined pill button Copy Email",
+      "grid": null,
+      "parentId": "ig-inner-card",
+      "box": {
+        "x": 0.54,
+        "y": 0.946,
+        "w": 0.128,
+        "h": 0.052
+      },
+      "px": {
+        "x": 726,
+        "y": 715,
+        "w": 172,
+        "h": 39
+      },
+      "aspect": 4.4103,
+      "palette": [
+        {
+          "hex": "#ebdac8",
+          "coverage": 0.9468
+        },
+        {
+          "hex": "#37170f",
+          "coverage": 0.0199
+        },
+        {
+          "hex": "#b49287",
+          "coverage": 0.0146
+        },
+        {
+          "hex": "#66463b",
+          "coverage": 0.0133
+        },
+        {
+          "hex": "#8c7868",
+          "coverage": 0.0053
+        }
+      ],
+      "detail": {
+        "energy": 24.0484
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 25,
+      "cropPath": "region-25.png"
+    },
+    {
+      "id": "ig-btn-watch",
+      "kind": "control",
+      "note": "Outlined pill button Watch Pitch",
+      "grid": null,
+      "parentId": "ig-inner-card",
+      "box": {
+        "x": 0.674,
+        "y": 0.946,
+        "w": 0.128,
+        "h": 0.052
+      },
+      "px": {
+        "x": 906,
+        "y": 715,
+        "w": 172,
+        "h": 39
+      },
+      "aspect": 4.4103,
+      "palette": [
+        {
+          "hex": "#ebdbc8",
+          "coverage": 0.943
+        },
+        {
+          "hex": "#33130e",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#5e4133",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#bc9d8d",
+          "coverage": 0.0159
+        },
+        {
+          "hex": "#936d5d",
+          "coverage": 0.004
+        }
+      ],
+      "detail": {
+        "energy": 24.8257
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 26,
+      "cropPath": "region-26.png"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "foreground-mask",
+      "regionId": "hero-collage-media",
+      "message": "hero-reach-pill exclude 4.5% of this reference. Check that the excluded pixels contain foreground, not artwork between separate text elements. Split overly broad foreground bounds; review grouping must not change geometry."
+    },
+    {
+      "severity": "error",
+      "code": "invalid-parent",
+      "regionId": "hero-mini-video-pip",
+      "message": "Parent must be a distinct container enclosing this region."
+    },
+    {
+      "severity": "error",
+      "code": "invalid-parent",
+      "regionId": "hero-reach-pill",
+      "message": "Parent must be a distinct container enclosing this region."
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region top-nav-bar: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region hero-card-shell: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region hero-collage-media: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region hero-mini-video-pip: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region bubble-grwm: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region bubble-storytime: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region bubble-lifestyle: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region pitch-card-shell: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region pitch-card-video: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region ig-card-shell: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region ig-inner-card: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+    },
+    {
+      "severity": "warning",
+      "code": "uncovered-ink",
+      "regionId": null,
+      "message": "14 grid cells have detail outside named regions. This is a coverage heuristic, not proof of missing components."
+    }
+  ],
+  "overlaps": [
+    {
+      "a": "top-nav-bar",
+      "b": "nav-home-btn",
+      "pixels": 2070.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "top-nav-bar",
+      "b": "nav-links",
+      "pixels": 9958.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "top-nav-bar",
+      "b": "nav-email-pill",
+      "pixels": 9118.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "top-nav-bar",
+      "b": "nav-search-btn",
+      "pixels": 1444.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "hero-collage-media",
+      "pixels": 259182.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "hero-mini-video-pip",
+      "pixels": 10112.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "hero-reach-pill",
+      "pixels": 11685.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "bubble-grwm",
+      "pixels": 4690.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "bubble-storytime",
+      "pixels": 4690.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "bubble-lifestyle",
+      "pixels": 4690.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "label-grwm",
+      "pixels": 1064.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "label-storytime",
+      "pixels": 1387.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "label-lifestyle",
+      "pixels": 1235.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "hero-title",
+      "pixels": 10956.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-card-shell",
+      "b": "hero-bio",
+      "pixels": 25908.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "hero-collage-media",
+      "b": "hero-mini-video-pip",
+      "pixels": 10112.0,
+      "relationship": "overlapping elements"
+    },
+    {
+      "a": "hero-collage-media",
+      "b": "hero-reach-pill",
+      "pixels": 11685.0,
+      "relationship": "overlapping elements"
+    },
+    {
+      "a": "pitch-card-shell",
+      "b": "pitch-card-title",
+      "pixels": 9537.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "pitch-card-shell",
+      "b": "pitch-card-video",
+      "pixels": 22656.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-card-shell",
+      "b": "ig-inner-card",
+      "pixels": 42460.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-card-shell",
+      "b": "ig-handle-text",
+      "pixels": 4030.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-card-shell",
+      "b": "ig-stats-line",
+      "pixels": 6993.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-card-shell",
+      "b": "ig-btn-copy",
+      "pixels": 6708.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-card-shell",
+      "b": "ig-btn-watch",
+      "pixels": 6708.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-inner-card",
+      "b": "ig-handle-text",
+      "pixels": 4030.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-inner-card",
+      "b": "ig-stats-line",
+      "pixels": 6993.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-inner-card",
+      "b": "ig-btn-copy",
+      "pixels": 6708.0,
+      "relationship": "container extent"
+    },
+    {
+      "a": "ig-inner-card",
+      "b": "ig-btn-watch",
+      "pixels": 6708.0,
+      "relationship": "container extent"
+    }
+  ],
+  "reviewGroups": {},
+  "uncoveredInkCells": [
+    "B0",
+    "C0",
+    "D0",
+    "E0",
+    "G0",
+    "H0",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1",
+    "G1",
+    "H1",
+    "I9"
+  ],
+  "comparisonSheets": [
+    {
+      "path": "comparison-1.png",
+      "regionIds": [
+        "hero-collage-media"
+      ]
+    }
+  ]
+}

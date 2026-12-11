@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 3,
+  "stage": "components",
+  "id": "components",
+  "title": "Plan and asset review · index.html",
+  "comp": {
+    "path": ".impeccable/mocks/comp-v2-1-burgundy-champagne.png",
+    "width": 1344,
+    "height": 756
+  },
+  "specSha256": "a7339cc6cad0127d423f877e24a264bff18eff0a48bb8e7e7c0527b80f724c17",
+  "components": [
+    {
+      "id": "hero-collage-media",
+      "name": "Hero collage media",
+      "kind": "image",
+      "role": "asset",
+      "box": {
+        "x": 0.185,
+        "y": 0.202,
+        "w": 0.63,
+        "h": 0.405
+      },
+      "note": "Three-panel editorial photography strip showing young Indian creator applying blush/makeup, smiling at cafe table, and filming mirror selfie",
+      "medium": "raster",
+      "preview": {
+        "kind": "image",
+        "path": "assets/plates/hero-collage-media.png"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "hero-mini-video-pip",
+      "name": "Hero mini video pip",
+      "kind": "image",
+      "role": "asset",
+      "box": {
+        "x": 0.198,
+        "y": 0.484,
+        "w": 0.095,
+        "h": 0.104
+      },
+      "note": "Floating rounded mini video thumbnail preview with play triangle overlay",
+      "medium": "raster",
+      "preview": {
+        "kind": "image",
+        "path": "assets/plates/hero-mini-video-pip.png"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "bubble-grwm",
+      "name": "Bubble grwm",
+      "kind": "image",
+      "role": "asset",
+      "box": {
+        "x": 0.187,
+        "y": 0.629,
+        "w": 0.05,
+        "h": 0.092
+      },
+      "note": "Circular creator highlight photo thumbnail for GRWM",
+      "medium": "raster",
+      "preview": {
+        "kind": "image",
+        "path": "assets/plates/bubble-grwm.png"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "bubble-storytime",
+      "name": "Bubble storytime",
+      "kind": "image",
+      "role": "asset",
+      "box": {
+        "x": 0.249,
+        "y": 0.629,
+        "w": 0.05,
+        "h": 0.092
+      },
+      "note": "Circular creator highlight photo thumbnail for Storytime",
+      "medium": "raster",
+      "preview": {
+        "kind": "image",
+        "path": "assets/plates/bubble-storytime.png"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "bubble-lifestyle",
+      "name": "Bubble lifestyle",
+      "kind": "image",
+      "role": "asset",
+      "box": {
+        "x": 0.311,
+        "y": 0.629,
+        "w": 0.05,
+        "h": 0.092
+      },
+      "note": "Circular creator highlight photo thumbnail for Lifestyle",
+      "medium": "raster",
+      "preview": {
+        "kind": "image",
+        "path": "assets/plates/bubble-lifestyle.png"
+      },
+      "dependencies": []
+    },
+    {
+      "id": "pitch-card-video",
+      "name": "Pitch card video",
+      "kind": "image",
+      "role": "asset",
+      "box": {
+        "x": 0.186,
+        "y": 0.922,
+        "w": 0.286,
+        "h": 0.078
+      },
+      "note": "Portrait creator video thumbnail peeking inside rounded border",
+      "medium": "raster",
+      "preview": {
+        "kind": "image",
+        "path": "assets/plates/pitch-card-video.png"
+      },
+      "dependencies": []
+    }
+  ],
+  "codeRegions": [
+    {
+      "id": "top-nav-bar",
+      "name": "Top nav bar",
+      "kind": "chrome",
+      "box": {
+        "x": 0.165,
+        "y": 0.052,
+        "w": 0.67,
+        "h": 0.095
+      },
+      "note": "Deep burgundy rounded pill top navigation bar"
+    },
+    {
+      "id": "nav-home-btn",
+      "name": "Nav home btn",
+      "kind": "control",
+      "box": {
+        "x": 0.174,
+        "y": 0.07,
+        "w": 0.034,
+        "h": 0.06
+      },
+      "note": "Circular cream home button inside top burgundy nav bar"
+    },
+    {
+      "id": "nav-links",
+      "name": "Nav links",
+      "kind": "text",
+      "box": {
+        "x": 0.208,
+        "y": 0.082,
+        "w": 0.285,
+        "h": 0.035
+      },
+      "note": "Cream navigation links @anjalis_core Formats Insights @LEESWAY0"
+    },
+    {
+      "id": "nav-email-pill",
+      "name": "Nav email pill",
+      "kind": "control",
+      "box": {
+        "x": 0.648,
+        "y": 0.068,
+        "w": 0.144,
+        "h": 0.062
+      },
+      "note": "Outlined burgundy email pill button anjali.core@outlook.com"
+    },
+    {
+      "id": "nav-search-btn",
+      "name": "Nav search btn",
+      "kind": "control",
+      "box": {
+        "x": 0.796,
+        "y": 0.074,
+        "w": 0.028,
+        "h": 0.05
+      },
+      "note": "Minimalist cream search icon button on right of top nav"
+    },
+    {
+      "id": "hero-card-shell",
+      "name": "Hero card shell",
+      "kind": "chrome",
+      "box": {
+        "x": 0.164,
+        "y": 0.166,
+        "w": 0.672,
+        "h": 0.634
+      },
+      "note": "Large rounded champagne-cream hero bento card"
+    },
+    {
+      "id": "hero-reach-pill",
+      "name": "Hero reach pill",
+      "kind": "control",
+      "box": {
+        "x": 0.592,
+        "y": 0.536,
+        "w": 0.212,
+        "h": 0.054
+      },
+      "note": "Deep burgundy rounded pill overlay showing Anjali (@anjalis_core) · 2.65M views (30d)"
+    },
+    {
+      "id": "label-grwm",
+      "name": "Label grwm",
+      "kind": "text",
+      "box": {
+        "x": 0.192,
+        "y": 0.728,
+        "w": 0.042,
+        "h": 0.025
+      },
+      "note": "Small caption GRWM under first circular highlight"
+    },
+    {
+      "id": "label-storytime",
+      "name": "Label storytime",
+      "kind": "text",
+      "box": {
+        "x": 0.248,
+        "y": 0.728,
+        "w": 0.054,
+        "h": 0.025
+      },
+      "note": "Small caption Storytime under second circular highlight"
+    },
+    {
+      "id": "label-lifestyle",
+      "name": "Label lifestyle",
+      "kind": "text",
+      "box": {
+        "x": 0.313,
+        "y": 0.728,
+        "w": 0.048,
+        "h": 0.025
+      },
+      "note": "Small caption Lifestyle under third circular highlight"
+    },
+    {
+      "id": "hero-title",
+      "name": "Hero title",
+      "kind": "text",
+      "box": {
+        "x": 0.435,
+        "y": 0.636,
+        "w": 0.185,
+        "h": 0.058
+      },
+      "note": "Editorial dark espresso serif headline Anjali's Core"
+    },
+    {
+      "id": "hero-bio",
+      "name": "Hero bio",
+      "kind": "text",
+      "box": {
+        "x": 0.435,
+        "y": 0.698,
+        "w": 0.378,
+        "h": 0.068
+      },
+      "note": "Two-line creator pitch paragraph describing Hinglish storytelling, GRWM, skincare, and 885K+ unique viewers/mo"
+    },
+    {
+      "id": "pitch-card-shell",
+      "name": "Pitch card shell",
+      "kind": "chrome",
+      "box": {
+        "x": 0.165,
+        "y": 0.822,
+        "w": 0.326,
+        "h": 0.178
+      },
+      "note": "Lower-left rounded taupe-bordered card container for 30s Creator Pitch Video"
+    },
+    {
+      "id": "pitch-card-title",
+      "name": "Pitch card title",
+      "kind": "text",
+      "box": {
+        "x": 0.18,
+        "y": 0.858,
+        "w": 0.215,
+        "h": 0.044
+      },
+      "note": "Cream serif heading 30s Creator Pitch Video"
+    },
+    {
+      "id": "ig-card-shell",
+      "name": "Ig card shell",
+      "kind": "chrome",
+      "box": {
+        "x": 0.508,
+        "y": 0.822,
+        "w": 0.327,
+        "h": 0.178
+      },
+      "note": "Lower-right deep burgundy rounded outer frame for Instagram Reach card"
+    },
+    {
+      "id": "ig-inner-card",
+      "name": "Ig inner card",
+      "kind": "chrome",
+      "box": {
+        "x": 0.528,
+        "y": 0.854,
+        "w": 0.287,
+        "h": 0.146
+      },
+      "note": "Champagne-cream inner social profile card inside burgundy container"
+    },
+    {
+      "id": "ig-handle-text",
+      "name": "Ig handle text",
+      "kind": "text",
+      "box": {
+        "x": 0.538,
+        "y": 0.88,
+        "w": 0.115,
+        "h": 0.034
+      },
+      "note": "Instagram handle @anjalis_core with small icon"
+    },
+    {
+      "id": "ig-stats-line",
+      "name": "Ig stats line",
+      "kind": "text",
+      "box": {
+        "x": 0.538,
+        "y": 0.916,
+        "w": 0.248,
+        "h": 0.028
+      },
+      "note": "Stats summary 2.65M views · 97.3% cold reach · 72.5% women"
+    },
+    {
+      "id": "ig-btn-copy",
+      "name": "Ig btn copy",
+      "kind": "control",
+      "box": {
+        "x": 0.54,
+        "y": 0.946,
+        "w": 0.128,
+        "h": 0.052
+      },
+      "note": "Outlined pill button Copy Email"
+    },
+    {
+      "id": "ig-btn-watch",
+      "name": "Ig btn watch",
+      "kind": "control",
+      "box": {
+        "x": 0.674,
+        "y": 0.946,
+        "w": 0.128,
+        "h": 0.052
+      },
+      "note": "Outlined pill button Watch Pitch"
+    }
+  ]
+}
