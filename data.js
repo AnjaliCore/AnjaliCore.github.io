@@ -185,11 +185,11 @@ window.ANJALI_SITE_DATA = {
       title: "Story-Infused Native Brand Integration",
       deliverableTag: "410K Peak Format",
       outcome: "410K Views · +570 Follows",
-      duration: "0:28",
+      duration: "0:16",
       hook03s: "\"Wait until you hear what actually happened — while I fix this one travel staple first.\"",
       whyItWorks: "Narrative curiosity keeps viewers watching past second 15 instead of swiping away on frame 1 of a product demo.",
       bestFor: "Snacks, beverages, personal care, campus essentials & apps",
-      poster: "assets/plates/bubble-storytime.png",
+      poster: "assets/plates/reel-storytime.png",
       videoSrc: "assets/videos/reel-storytime.mp4"
     },
     {
@@ -199,11 +199,11 @@ window.ANJALI_SITE_DATA = {
       title: "20-Second Life Lesson / Cafe & Desk POV",
       deliverableTag: "10.3K Shares Benchmark",
       outcome: "226K Views · 21.8% Likes",
-      duration: "0:20",
+      duration: "0:22",
       hook03s: "\"Tiny daily reset when the week feels chaotic — step one is already on my desk.\"",
       whyItWorks: "Warm color grading and quiet aspiration generate high Saves (8.2K) and Shares (10.3K), signaling the algorithm to push cold reach.",
       bestFor: "Beverages, lifestyle accessories, stationery, reading & wellness",
-      poster: "assets/plates/bubble-lifestyle.png",
+      poster: "assets/plates/reel-lifestyle.png",
       videoSrc: "assets/videos/reel-lifestyle.mp4"
     },
     {
@@ -213,11 +213,11 @@ window.ANJALI_SITE_DATA = {
       title: "3-Hook Performance Ad Matrix",
       deliverableTag: "Meta Ads & Raw B-Roll",
       outcome: "Ready for Paid Whitelisting",
-      duration: "0:22",
+      duration: "0:21",
       hook03s: "Hook A (Problem) · Hook B (Texture Reveal) · Hook C (Hinglish Reaction) paired with 1 core body.",
       whyItWorks: "Media buyers can test three 0–3s scroll stoppers against one validated product storyline to drop CPA fast.",
       bestFor: "D2C performance teams scaling Meta & Instagram Ads",
-      poster: "assets/plates/hero-mini-video-pip.png",
+      poster: "assets/plates/reel-ugc-pack.png",
       videoSrc: "assets/videos/reel-ugc-pack.mp4"
     },
     {
@@ -227,11 +227,11 @@ window.ANJALI_SITE_DATA = {
       title: "Serialized Cliffhanger Placement",
       deliverableTag: "High Return-Viewer Loop",
       outcome: "13K–23K Consistent Baseline",
-      duration: "0:26",
+      duration: "0:24",
       hook03s: "\"Part 2 of why everyone asked about this look — and the detail I missed yesterday.\"",
       whyItWorks: "Recurring serialized arcs bring audiences back to profile visits (102.2K/mo) rather than one-off impressions.",
       bestFor: "Routine-based skincare cycles, jewelry drops & multi-SKU launches",
-      poster: "assets/plates/pitch-card-video-full.png",
+      poster: "assets/plates/reel-series.png",
       videoSrc: "assets/videos/reel-series.mp4"
     },
     {
@@ -241,11 +241,11 @@ window.ANJALI_SITE_DATA = {
       title: "Long-Form Haul / GRWM & Shorts Mirror",
       deliverableTag: "Secondary Cross-Platform",
       outcome: "Day-in-the-Life + Shorts",
-      duration: "0:45 / 6:00",
+      duration: "0:28",
       hook03s: "\"Testing the full routine from 8 AM commute to midnight wind-down on camera.\"",
       whyItWorks: "Instagram carries cold viral velocity; @LEESWAY0 adds unhurried try-on context and evergreen search shelf life.",
       bestFor: "Bundled brand add-ons, deeper unboxings & seasonal routines",
-      poster: "assets/plates/hero-collage-media.png",
+      poster: "assets/plates/reel-youtube.png",
       videoSrc: "assets/videos/reel-youtube.mp4"
     }
   ],
