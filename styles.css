@@ -496,7 +496,7 @@ button, a {
   top: 92.2%;
   width: 28.6%;
   height: 7.8%;
-  border-radius: 16px 16px 0 0;
+  border-radius: 18px 18px 0 0;
   border: 1.5px solid var(--surface-champagne);
   border-bottom: none;
   overflow: hidden;
@@ -611,6 +611,7 @@ button, a {
   grid-template-columns: 48.66% 48.8%;
   justify-content: space-between;
   align-items: stretch;
+  margin-top: -1px;
 }
 
 /* Row 2 Left: Pitch Video Player Continuation */
@@ -623,6 +624,7 @@ button, a {
   display: flex;
   flex-direction: column;
   gap: 14px;
+  min-width: 0;
 }
 
 .mobile-only-heading {
@@ -824,10 +826,12 @@ button, a {
   border-radius: 0 0 24px 24px;
   padding: 0 6.12% 24px;
   display: flex;
+  min-width: 0;
 }
 
 .ig-lower-cream {
   width: 100%;
+  min-width: 0;
   background: var(--surface-champagne);
   border-radius: 0 0 18px 18px;
   padding: 18px 22px 22px;
@@ -925,6 +929,9 @@ button, a {
   font-size: 12px;
   font-weight: 500;
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -1107,6 +1114,9 @@ button, a {
   position: absolute;
   inset: 0;
   opacity: 0;
+  object-fit: contain;
+  object-position: center center;
+  background: #22130d;
 }
 
 .format-media-wrap video.is-playing {
@@ -1632,6 +1642,7 @@ button, a {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
+  align-items: end;
 }
 
 .field-group {
@@ -1812,6 +1823,20 @@ button, a {
 /* =========================================================================
    RESPONSIVE BREAKPOINTS (Tablet & Mobile Stacked Bento)
    ========================================================================= */
+@media (min-width: 1080px) and (max-width: 1260px) {
+  .format-badge {
+    font-size: 10.5px;
+    padding: 3px 8px;
+  }
+
+  .ig-lower-actions .btn-burgundy,
+  .ig-lower-actions .btn-outline,
+  .brief-secondary-btns .btn-outline {
+    font-size: 11.5px;
+    padding: 8px 10px;
+  }
+}
+
 @media (max-width: 1079px) {
   .comp-viewport {
     aspect-ratio: auto;
@@ -1866,8 +1891,9 @@ button, a {
   .nav-links {
     order: 4;
     width: 100%;
+    flex-wrap: wrap;
     justify-content: space-between;
-    gap: 8px;
+    gap: 6px 10px;
     padding-top: 8px;
     border-top: 1px solid rgba(232, 216, 198, 0.22);
     font-size: 13px;
@@ -1882,7 +1908,9 @@ button, a {
     min-height: 40px;
     height: auto;
     font-size: 12px;
-    padding: 0 14px;
+    padding: 0 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .nav-search-btn {
@@ -1910,17 +1938,18 @@ button, a {
     position: static;
     width: 100%;
     height: auto;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 1344 / 486;
     border-radius: 16px;
   }
 
   .hero-pip-frame {
     position: absolute;
     left: 10px;
-    bottom: 62px;
+    bottom: 60px;
     top: auto;
-    width: 78px;
-    height: 60px;
+    width: clamp(72px, 16vw, 112px);
+    height: auto;
+    aspect-ratio: 16 / 9;
   }
 
   .hero-reach-pill {
@@ -1999,8 +2028,9 @@ button, a {
   }
 
   .row2-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
+    margin-top: 0;
   }
 
   .bento-pitch-lower {
@@ -2017,7 +2047,10 @@ button, a {
     margin-top: 0;
     border: 1.5px solid var(--surface-champagne);
     border-radius: 18px;
-    aspect-ratio: 4 / 4.3;
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+    aspect-ratio: 3 / 4;
   }
 
   .pitch-poster-img {
@@ -2041,14 +2074,31 @@ button, a {
   }
 
   .formats-grid,
+  .collab-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .insights-top-grid,
-  .collab-grid,
   .brief-builder-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1079px) and (max-height: 500px) {
+  .pitch-player-shell {
+    max-width: 240px;
   }
 }
 
 @media (max-width: 640px) {
+  .hero-collage-frame {
+    aspect-ratio: 2.2 / 1;
+  }
+
+  .formats-grid,
+  .collab-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .velocity-row {
     grid-template-columns: 1fr auto;
     gap: 6px 10px;
@@ -2102,6 +2152,50 @@ button, a {
   .btn-outline,
   .topic-pill {
     min-height: 44px;
+  }
+}
+
+@media (max-width: 390px) {
+  .m-nav-group {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .nav-links {
+    justify-content: space-around;
+    gap: 6px 8px;
+    font-size: 12px;
+  }
+
+  .nav-email-btn {
+    font-size: 11.5px;
+    padding: 0 10px;
+  }
+
+  .bento-pitch-lower,
+  .bento-ig-lower {
+    padding: 12px;
+  }
+
+  .ig-lower-cream {
+    padding: 14px;
+  }
+
+  .ig-kpi-trio {
+    gap: 6px;
+  }
+
+  .kpi-tile {
+    padding: 8px 4px;
+    min-width: 0;
+  }
+
+  .kpi-val {
+    font-size: 14.5px;
+  }
+
+  .kpi-lbl {
+    font-size: 11px;
   }
 }
 
